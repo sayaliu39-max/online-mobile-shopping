@@ -18,7 +18,7 @@ Online Mobile Shopping System is a web-based application that allows customers t
 |US-01|As a Customer, I want to search and filter mobile products, so that I can easily find the products I need.|
 |US-02|As a Customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout.|
 |US-03| As a Customer, I want to make secure online payments, so that I can complete my purchase safely.|
-|US-04 As a Customer, I want to track my orders, so that I can know the current delivery status.|
+|US-04|As a Customer, I want to track my orders, so that I can know the current delivery status.|
 |US-05| As a Store Admin, I want to add, edit, and delete product listings, so that I can manage the product catalog.|
 |US-06 As a Store Admin, I want to receive low-stock alerts, so that I can restock products on time.|
 |US-07| As a Customer, I want to give product ratings and reviews, so that I can share my shopping experience with others.|
